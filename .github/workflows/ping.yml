@@ -1,0 +1,13 @@
+name: Ping Replit
+
+on:
+  schedule:
+    - cron: "*/15 * * * *"   # Every 15 minutes
+  workflow_dispatch:         # Allows manual run
+
+jobs:
+  ping:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Ping Replit App
+        run: curl -fsS https://2409078e-532f-4faf-9051-2242743627fc-00-1ne9lx56w8bxq.worf.replit.dev/ || true
